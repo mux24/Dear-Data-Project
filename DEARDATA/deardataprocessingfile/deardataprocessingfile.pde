@@ -7,9 +7,10 @@ class Button {
   String label;
   int labelXPOS, labelYPOS;
   color buttonColour, textColour;
+  boolean isPressed = false;
 
   // constructor
-  Button (int xPos, int yPos, int width, int height, String label, int labelXPOS, int labelYPOS, color buttonColour, color textColour) {
+  Button (int xPos, int yPos, int width, int height, String label, int labelXPOS, int labelYPOS, color buttonColour, color textColour, boolean isPressed) {
     this.xPos = xPos;
     this.yPos = yPos;
     this.width = width;
@@ -19,6 +20,7 @@ class Button {
     this.labelYPOS = labelYPOS;
     this.buttonColour = buttonColour;
     this.textColour = textColour;
+    this.isPressed = isPressed;
   }
 
 
@@ -42,6 +44,7 @@ Button button1;
 Button button2;
 Button button3;
 
+PImage scaraImg;
 
 void setup() {
 
@@ -50,7 +53,9 @@ void setup() {
   size(1280, 720);
   fill(0, 0, 255);
   
-
+  size(1280, 720);
+  scaraImg = loadImage("Wanderer_Card.png");
+  scaraImg.resize(scaraImg.width/4, scaraImg.height/4);
 
 
   button1 = new Button(5, 75, 420, 640, "Games", 20, 105, #D8D8D8, #0F0F0F);
@@ -76,4 +81,16 @@ void draw() {
   textSize(60);
   text("Dear Data: Fiction", 420, 60);
 
+
+  
+  if (mousePressed && (mouseButton == LEFT)) {
+    image(scaraImg, 0, 240);
+    
+    textSize(50);
+    text("Scaramouche", 10, 50);
+    
+    textSize(20);
+    text("Scaramouche is a character from Genshin Impact. Continue analysis here...", 640, 200);
+    
+  }
 }
