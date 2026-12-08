@@ -1,47 +1,180 @@
-Subjects chosen for Dear Data:
-1. Games Played:
-a. Genshin Impact
-i. Scaramouche
-ii. Furina
-iii. Ineffa
-iv. Baizhu
-v. Yelan
-vi. Vesna
-b. Zenless Zone Zero
-i. Burnice White
-ii. Asaba Harumasa
-iii. Trigger
-iv. Sunna
-v. Aria
-vi. Nangong Yu
-2. Books Read:
-a. Tokyo Ghoul
-i. Ken Kaneki
-ii. Touka Kirishima
-iii. Rize Kamishiro
-iv. Hinami Fueguchi
-v. Ayato Kirishima
-vi. Kuzen Yoshimura
-b. Naruto
-i. Naruto Uzumaki
-ii. Shikamaru Nada
-iii. Choji Akimichi
-iv. Neji Hyuga
-v. Kiba Inuzuka
-vi. Rock Lee
-3. TV Series watched:
-a. Transformers: Prime
-i. Optimus Prime
-ii. Bumblebee
-iii. Arcee
-iv. Bulkhead
-v. Ratchet
-vi. Smokescreen
-b. Power Rangers: Wild Force
-i. Cole
-ii. Taylor
-iii. Max
-iv. Alyssa
-v. Danny
-vi. Merrick
+Subjects chosen for Dear Data
+
+
+
+Games Played
+
+
+Genshin Impact
+
+Scaramouche
+Furina
+Ineffa
+Baizhu
+Yelan
+
+
+Zenless Zone Zero
+
+Asaba Harumasa
+Trigger
+Sunna
+Aria
+Nangong Yu
+
+
+Call of Duty: Black Ops 1
+
+Alex Mason
+Frank Woods
+Grigori Weaver
+Viktor Reznov
+Jason Hudson
+
+
+Grand Theft Auto 5
+
+Franklin Clinton
+Michael De Santa
+Trevor Philips
+David Norton
+Lamar Davis 
+
+
+Blue Archive
+
+Sensei
+Alice Tendou
+Hoshino Takanashi
+Momoi Saiba
+Azusa Shirasu
+
+
+Books Read
+
+
+Tokyo Ghoul
+
+Ken Kaneki
+Touka Kirishima
+Rize Kamishiro
+Hinami Fueguchi
+Kuzen Yoshimura
+
+
+Naruto
+
+Naruto Uzumaki
+Shikamaru Nada
+Choji Akimichi
+Neji Hyuga
+Kiba Inuzuka
+
+
+Silverfin
+
+James Bond
+George Hellebore
+Randolph Hellebore
+Red Kelly
+Wilder Lawless
+
+A Silent Voice
+
+Shoya
+Shouko
+Yuzuru
+Tomohiro
+Satoshi
+
+
+The Enemy
+
+Small Sam
+Maxie
+Ed
+The Kid
+Saint George
+
+
+Animations watched
+
+Transformers: Prime
+
+Optimus Prime
+Bumblebee
+Arcee
+Bulkhead
+Ratchet
+
+Cyberpunk: Edgerunners
+
+David
+Lucy
+Rebecca
+Maine
+Kiwi
+
+
+Puss in Boots: The last wish
+Puss
+Perrito
+Kitty
+Death
+Jack Horner
+
+
+Robot Boy 2005
+Robotgirl
+Robotboy
+Tommy Turnbull
+Gus Turner
+Lola Mbola
+
+Ben 10 series
+XLR8
+Ditto
+Heatblast
+Diamondhead
+Ghostfreak
+
+
+
+Live action watched
+
+
+Power Rangers: Wild Force
+Cole
+Taylor
+Max
+Alyssa
+Danny
+
+Spider Man: Brand New Day
+Peter Parker
+Jean Gray
+Bill Metzger
+Frank Castle
+Ned Leeds
+
+Lazytown
+Sportacus
+Stephanie
+Robbie Rotten
+Pixel
+Stingy
+
+The Batman
+Batman
+Catwoman
+Riddler
+Falcone
+Bella Real
+
+Superman 2025
+Superman
+Mr Terrific
+Guy Gardner
+Lex Luthor
+Vasil Ghurkos
 
