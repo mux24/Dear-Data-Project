@@ -1,0 +1,101 @@
+CharacterName,MoralAlignment,PowerLevel,PersonalImpact,isFrom,Media
+Scaramouche,Chaotic Neutral,9,9,Genshin Impact,game
+Furina,Neutral Good,8,10,Genshin Impact,game
+Ineffa,Neutral,8,7,Genshin Impact,game
+Baizhu,Neutral Good,8,6,Genshin Impact,game
+Yelan,Chaotic Good,8,7,Genshin Impact,game
+Asaba Harumasa,Neutral Good,8,8,Zenless Zone Zero,game
+Trigger,Neutral,8,7,Zenless Zone Zero,game
+Sunna,Neutral Good,5,7,Zenless Zone Zero,game
+Aria,Neutral Good,6,7,Zenless Zone Zero,game
+Nangong Yu,Chaotic Good,6,7,Zenless Zone Zero,game
+Alex Mason,Neutral Good,8,9,Call of Duty: Black Ops 1,game
+Frank Woods,Chaotic Good,8,9,Call of Duty: Black Ops 1,game
+Grigori Weaver,Neutral Good,8,7,Call of Duty: Black Ops 1,game
+Viktor Reznov,Chaotic Good,9,10,Call of Duty: Black Ops 1,game
+Jason Hudson,Lawful Neutral,8,7,Call of Duty: Black Ops 1,game
+Franklin Clinton,Neutral,8,8,Grand Theft Auto 5,game
+Michael De Santa,Chaotic Neutral,8,8,Grand Theft Auto 5,game
+Trevor Philips,Chaotic Evil,9,9,Grand Theft Auto 5,game
+David Norton,Lawful Neutral,6,5,Grand Theft Auto 5,game
+Lamar Davis,Chaotic Neutral,5,7,Grand Theft Auto 5,game
+Sensei,Neutral Good,6,10,Blue Archive,game
+Alice Tendou,Lawful Good,8,9,Blue Archive,game
+Hoshino Takanashi,Neutral Good,9,9,Blue Archive,game
+Momoi Saiba,Chaotic Good,5,7,Blue Archive,game
+Azusa Shirasu,Neutral Good,7,8,Blue Archive,game
+Ken Kaneki,Chaotic Good,10,10,Tokyo Ghoul,book
+Touka Kirishima,Neutral Good,8,9,Tokyo Ghoul,book
+Rize Kamishiro,Chaotic Evil,8,7,Tokyo Ghoul,book
+Hinami Fueguchi,Neutral Good,6,8,Tokyo Ghoul,book
+Kuzen Yoshimura,Lawful Good,9,8,Tokyo Ghoul,book
+Naruto Uzumaki,Neutral Good,10,10,Naruto,book
+Shikamaru Nara,Lawful Neutral,8,9,Naruto,book
+Choji Akimichi,Neutral Good,8,7,Naruto,book
+Neji Hyuga,Lawful Neutral,8,8,Naruto,book
+Kiba Inuzuka,Chaotic Good,6,6,Naruto,book
+James Bond,Lawful Good,6,7,Silverfin,book
+George Hellebore,Chaotic Evil,5,5,Silverfin,book
+Randolph Hellebore,Chaotic Evil,7,6,Silverfin,book
+Red Kelly,Neutral Good,5,6,Silverfin,book
+Wilder Lawless,Chaotic Neutral,5,5,Silverfin,book
+Shoya Ishida,Chaotic Good,2,10,A Silent Voice,book
+Shouko Nishimiya,Neutral Good,2,10,A Silent Voice,book
+Yuzuru Nishimiya,Neutral Good,2,9,A Silent Voice,book
+Tomohiro Nagatsuka,Chaotic Good,2,7,A Silent Voice,book
+Satoshi Ueno,Chaotic Neutral,2,5,A Silent Voice,book
+Small Sam,Neutral Good,3,8,The Enemy,book
+Maxie,Neutral Good,5,7,The Enemy,book
+Ed,Chaotic Good,5,7,The Enemy,book
+The Kid,Chaotic Neutral,5,6,The Enemy,book
+Saint George,Lawful Neutral,8,6,The Enemy,book
+Optimus Prime,Lawful Good,10,9,Transformers: Prime,animation
+Bumblebee,Neutral Good,8,9,Transformers: Prime,animation
+Arcee,Neutral Good,8,8,Transformers: Prime,animation
+Bulkhead,Neutral Good,8,7,Transformers: Prime,animation
+Ratchet,Lawful Neutral,8,7,Transformers: Prime,animation
+David Martinez,Chaotic Good,8,10,Cyberpunk: Edgerunners,animation
+Lucy,Neutral Good,8,10,Cyberpunk: Edgerunners,animation
+Rebecca,Chaotic Good,7,9,Cyberpunk: Edgerunners,animation
+Maine,Lawful Neutral,8,8,Cyberpunk: Edgerunners,animation
+Kiwi,Chaotic Neutral,6,6,Cyberpunk: Edgerunners,animation
+Puss in Boots,Chaotic Good,8,9,Puss in Boots: The Last Wish,animation
+Perrito,Neutral Good,2,9,Puss in Boots: The Last Wish,animation
+Kitty Softpaws,Chaotic Good,7,8,Puss in Boots: The Last Wish,animation
+Death,Lawful Neutral,10,10,Puss in Boots: The Last Wish,animation
+Jack Horner,Chaotic Evil,9,7,Puss in Boots: The Last Wish,animation
+Robotgirl,Neutral Good,7,7,Robotboy,animation
+Robotboy,Neutral Good,8,9,Robotboy,animation
+Tommy Turnbull,Neutral Good,2,8,Robotboy,animation
+Gus Turner,Chaotic Neutral,2,6,Robotboy,animation
+Lola Mbola,Neutral Good,2,6,Robotboy,animation
+XLR8,Neutral Good,7,8,Ben 10,animation
+Ditto,Chaotic Good,5,7,Ben 10,animation
+Heatblast,Neutral Good,7,8,Ben 10,animation
+Diamondhead,Lawful Good,9,8,Ben 10,animation
+Ghostfreak,Chaotic Evil,8,8,Ben 10,animation
+Cole Evans,Lawful Good,8,8,Power Rangers: Wild Force,liveaction
+Taylor Earhardt,Lawful Good,8,7,Power Rangers: Wild Force,liveaction
+Max Cooper,Chaotic Good,6,6,Power Rangers: Wild Force,liveaction
+Alyssa Enrile,Neutral Good,6,6,Power Rangers: Wild Force,liveaction
+Danny Delgado,Neutral Good,6,6,Power Rangers: Wild Force,liveaction
+Peter Parker,Neutral Good,8,9,Spider-Man: Brand New Day,liveaction
+Jean Grey,Neutral Good,9,8,Spider-Man: Brand New Day,liveaction
+Bill Metzger,Neutral,3,5,Spider-Man: Brand New Day,liveaction
+Frank Castle,Chaotic Neutral,8,8,Spider-Man: Brand New Day,liveaction
+Ned Leeds,Neutral Good,2,7,Spider-Man: Brand New Day,liveaction
+Sportacus,Lawful Good,8,8,LazyTown,liveaction
+Stephanie,Neutral Good,3,8,LazyTown,liveaction
+Robbie Rotten,Chaotic Evil,5,9,LazyTown,liveaction
+Pixel,Neutral Good,3,3,LazyTown,liveaction
+Stingy,Chaotic Neutral,2,3,LazyTown,liveaction
+Batman,Lawful Neutral,9,10,The Batman,liveaction
+Catwoman,Chaotic Neutral,7,8,The Batman,liveaction
+The Riddler,Chaotic Evil,7,9,The Batman,liveaction
+Carmine Falcone,Lawful Evil,7,7,The Batman,liveaction
+Bella Reál,Lawful Good,2,7,The Batman,liveaction
+Superman,Lawful Good,10,10,Superman,liveaction
+Mr. Terrific,Lawful Good,9,8,Superman,liveaction
+Guy Gardner,Chaotic Good,9,8,Superman,liveaction
+Lex Luthor,Lawful Evil,9,9,Superman,liveaction
+Vasil Ghurkos,Lawful Evil,7,6,Superman,liveaction
