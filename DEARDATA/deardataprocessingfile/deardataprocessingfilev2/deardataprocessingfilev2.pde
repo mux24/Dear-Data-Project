@@ -408,7 +408,7 @@ void drawAllCharacters() {
 
   textSize(40);
   fill(0);
-  text("All Characters", 20, 110);
+
 
   textSize(14);
   fill(0);
